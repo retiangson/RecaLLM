@@ -1,0 +1,103 @@
+# ---------------------------
+# PYTHON BASICS
+# ---------------------------
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.pkl
+*.pickle
+.Python
+
+# Virtual environment
+venv/
+.venv/
+ENV/
+env/
+python_env/
+
+# Caches
+.cache/
+.ipynb_checkpoints/
+
+# ---------------------------
+# FASTAPI / UVICORN
+# ---------------------------
+*.log
+logs/
+uvicorn.log
+
+# ---------------------------
+# ENVIRONMENT FILES
+# ---------------------------
+.env
+.env.*
+!.env.example
+
+# ---------------------------
+# MODEL WEIGHTS (LOCAL LLMs)
+# NEVER COMMIT MODELS
+# ---------------------------
+app/models/llm/*
+app/models/embeddings/*
+app/models/sd15/*
+app/models/whisper/*
+
+# Allow empty directories to remain
+!app/models/llm/.gitkeep
+!app/models/embeddings/.gitkeep
+!app/models/sd15/.gitkeep
+!app/models/whisper/.gitkeep
+
+# ---------------------------
+# VECTOR DB / FAISS
+# ---------------------------
+data/faiss.index
+data/documents.jsonl
+data/videos/*
+data/audio/*
+data/uploads/*
+!data/.gitkeep
+
+# ---------------------------
+# HUGGINGFACE & TORCH CACHE
+# ---------------------------
+~/.cache/huggingface/
+~/.cache/torch/
+hf_cache/
+torch_cache/
+cache/
+
+# ---------------------------
+# BUILDS / DISTRIBUTIONS
+# ---------------------------
+dist/
+build/
+*.egg-info/
+*.egg
+
+# ---------------------------
+# PYTEST / TEST OUTPUT
+# ---------------------------
+.pytest_cache/
+coverage/
+htmlcov/
+
+# ---------------------------
+# IDE / EDITORS
+# ---------------------------
+.vscode/
+.vscode/*
+!.vscode/settings.json
+.idea/
+*.iml
+
+# ---------------------------
+# BACKUPS / TEMP FILES
+# ---------------------------
+*.bak
+*.tmp
+*.swp
+*.orig
+.DS_Store
+Thumbs.db
